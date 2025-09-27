@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        font-size: 20px;
+    }
+
+    .container {
+        font-size: 20px;
+        background-color: aqua;
+        width: 50%;
+    }
+
+    .absolutepx {
+        font-size: 50px;
+        background-color: violet;
+        width: 60%;
+        width: 100vw;
+        width: 60vw;
+    }
+
+    .relativeem {
+        font-size: 2em;
+    }
+
+    .relativerem {
+        font-size: 1.5rem;
+    }
+</style>
+<body>
+    <div class="container">
+        <p class="absolutepx">This is a px paragraph</p>
+        <p class="relativeem">This is a em paragraph</p>
+        <p class="relativerem">This is a rem paragraph</p>
+    </div>
+</body>
+</html>

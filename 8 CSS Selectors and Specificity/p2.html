@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div p {
+        color: red;
+    }
+    
+    /* id will be given priority above class. */
+    /* class has least preference. id has more preference. And the most preference here is for the 
+    internal styling */
+    /* style > id > class */
+
+    #pid {
+        color: aqua;
+    }
+
+    .pclass {
+        color: green;
+    }
+</style>
+<body>
+    <div>
+        <p>Paragraph is inside div</p>
+    </div>
+    <p style="color: blueviolet;" class="pclass" id="pid">Paragraph is outside div</p>
+</body>
+</html>

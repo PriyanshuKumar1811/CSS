@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.head1 {
+    color: red;
+}
+
+#thirdElement {
+    color: purple;
+}
+
+.head1, .ptag {
+    background-color: aqua;
+    margin: 10px;
+}
